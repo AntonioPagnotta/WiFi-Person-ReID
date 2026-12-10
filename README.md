@@ -1,4 +1,4 @@
-# Wi-Fi Person Re-Identification (Wi-PER81)
+# Wi-Fi Person Re-Identification (Wi-PER81 - ReID44)
 
 ## Motivation & Prior Issues
 
