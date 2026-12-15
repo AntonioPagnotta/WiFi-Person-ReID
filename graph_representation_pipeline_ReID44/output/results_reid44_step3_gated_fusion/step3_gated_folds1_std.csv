@@ -1,0 +1,11 @@
+metodo,mean mAP,mean R1,cross mAP,cross R1,cross_rev mAP,cross_rev R1,same_saluto mAP,same_saluto R1,same_tpose mAP,same_tpose R1
+RANDOM (caso),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+amp static | LDA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+amp_static + ph (pd) | LDA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+amp_static + ph (hampel) | LDA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+GNN Two-Stream (pd) [Step 2],0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+GNN Gated Two-Stream (pd) [Step 3],0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+GNN Gated Two-Stream (pd) +center,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+GNN Two-Stream (hampel) [Step 2],0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+GNN Gated Two-Stream (hampel) [Step 3],0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+GNN Gated Two-Stream (hampel) +center,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

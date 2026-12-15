@@ -1,0 +1,17 @@
+method,mean mAP,mean R1,cross mAP,cross R1,cross_rev mAP,cross_rev R1,same_saluto mAP,same_saluto R1,same_tpose mAP,same_tpose R1
+RANDOM (chance),14.49,8.78,15.14,9.84,15.1,9.25,13.9,8.07,13.85,7.95
+amp static (no empty room) + LDA,34.27,35.0,29.72,28.64,28.59,24.55,41.97,46.36,36.8,40.45
+amp basic (no empty room) + LDA,32.18,33.41,27.86,28.18,27.31,26.36,41.0,45.0,32.55,34.09
+ph static (no empty room) + LDA,34.63,34.77,31.22,30.45,30.03,26.82,40.79,44.55,36.48,37.27
+ph dyn (no empty room) + LDA,29.79,27.27,26.93,22.27,25.96,19.09,36.29,37.27,29.99,30.45
+ph all (no empty room) + LDA,38.24,39.89,33.15,30.91,33.02,34.09,46.22,50.91,40.57,43.64
+amp static + ph static (no empty room) + LDA,38.07,41.36,33.68,36.36,32.39,33.18,46.5,52.73,39.71,43.18
+amp static + ph dyn (no empty room) + LDA,38.81,39.32,34.13,31.36,34.78,33.64,45.51,46.36,40.81,45.91
+amp basic + ph all (no empty room) + LDA,37.86,42.16,33.25,35.45,33.07,38.64,47.2,54.09,37.9,40.45
+empty-sub static + LDA,29.03,28.18,25.33,24.09,25.29,23.64,37.01,40.45,28.49,24.55
+empty-sub basic + LDA,29.48,29.32,24.02,20.45,25.15,24.09,37.42,41.36,31.32,31.36
+empty-sub + ph all + LDA,35.71,38.3,30.21,30.45,29.51,28.18,45.38,51.82,37.75,42.73
+amp static + empty-sub static + LDA,34.29,37.73,29.02,31.82,28.26,26.82,44.06,53.18,35.83,39.09
+DIAG ph_sto (hardware) + LDA,21.09,17.16,20.19,15.0,20.68,15.45,20.94,15.45,22.55,22.73
+WiFiGAT trained 40 ep. (norm=none),28.43,24.89,24.92,20.0,25.39,22.27,33.8,28.64,29.63,28.64
+WiFiGAT trained 40 ep. (norm=none) +center (transductive),28.65,24.89,25.27,20.45,25.32,22.27,34.26,30.0,29.76,26.82

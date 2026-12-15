@@ -1,0 +1,15 @@
+metodo,mean mAP,mean R1,cross mAP,cross R1,cross_rev mAP,cross_rev R1,same_saluto mAP,same_saluto R1,same_tpose mAP,same_tpose R1
+RANDOM (caso),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+amp static | LDA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+amp_static + ph (pd) | LDA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+amp_static + ph (hampel) | LDA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Two-Stream non-gated (pd),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Gated node (pd),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Gated node (pd) +center,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Gated graph (pd),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Gated graph (pd) +center,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Two-Stream non-gated (hampel),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Gated node (hampel),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Gated node (hampel) +center,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Gated graph (hampel),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Gated graph (hampel) +center,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

@@ -1,0 +1,5 @@
+method,mean mAP,mean R1,cross mAP,cross R1,cross_rev mAP,cross_rev R1,same_saluto mAP,same_saluto R1,same_tpose mAP,same_tpose R1
+RANDOM (chance),0.08,0.36,0.29,1.08,0.23,0.41,0.54,0.78,0.09,0.77
+NESTED SELECTION (honest),3.0,5.31,3.08,6.73,3.23,6.86,6.2,7.5,3.47,7.09
+v12 baseline: ph all | cos,3.05,3.99,3.03,5.3,3.47,6.08,6.45,7.82,3.25,4.98
+best fixed config [ph all | cos+S] (optimistic),3.06,5.35,3.12,6.68,3.15,6.86,6.19,7.5,3.18,8.37

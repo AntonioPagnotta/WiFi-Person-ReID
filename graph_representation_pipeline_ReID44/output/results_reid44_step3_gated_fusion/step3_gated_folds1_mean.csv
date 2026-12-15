@@ -1,0 +1,11 @@
+metodo,mean mAP,mean R1,cross mAP,cross R1,cross_rev mAP,cross_rev R1,same_saluto mAP,same_saluto R1,same_tpose mAP,same_tpose R1
+RANDOM (caso),14.47,8.41,14.69,8.27,14.73,8.82,14.76,9.18,13.71,7.36
+amp static | LDA,35.16,35.91,28.77,29.09,29.28,27.27,39.4,45.45,43.19,41.82
+amp_static + ph (pd) | LDA,39.91,39.55,37.9,40.0,37.59,32.73,39.15,34.55,45.01,50.91
+amp_static + ph (hampel) | LDA,41.12,45.0,35.33,36.36,36.72,40.0,44.78,50.91,47.63,52.73
+GNN Two-Stream (pd) [Step 2],34.39,35.45,30.78,32.73,30.05,32.73,38.6,38.18,38.13,38.18
+GNN Gated Two-Stream (pd) [Step 3],35.73,35.91,32.26,30.91,31.16,29.09,40.73,43.64,38.8,40.0
+GNN Gated Two-Stream (pd) +center,36.03,36.82,33.07,32.73,31.31,30.91,40.71,41.82,39.01,41.82
+GNN Two-Stream (hampel) [Step 2],35.1,36.36,30.85,29.09,34.23,40.0,38.3,40.0,37.02,36.36
+GNN Gated Two-Stream (hampel) [Step 3],36.22,35.0,32.05,27.27,34.55,40.0,40.53,43.64,37.77,29.09
+GNN Gated Two-Stream (hampel) +center,36.19,35.0,31.98,27.27,34.48,40.0,40.11,43.64,38.17,29.09

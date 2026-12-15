@@ -1,0 +1,13 @@
+metodo,media mAP,media R1,cross mAP,cross R1,cross_rev mAP,cross_rev R1,same_saluto mAP,same_saluto R1,same_tpose mAP,same_tpose R1
+RANDOM (caso),0.08,0.36,0.29,1.08,0.23,0.41,0.54,0.78,0.09,0.77
+"Basic, finestre (coseno)",0.84,2.6,2.76,3.4,2.79,7.77,5.22,11.13,3.95,5.94
+"Basic, reg. intera (coseno)",1.02,0.75,2.86,3.96,2.36,4.14,5.11,5.66,3.36,3.4
+"Tutte le feature, reg. intera (coseno)",0.6,0.56,2.53,3.49,1.79,2.03,4.88,8.07,2.32,6.43
+"Basic, finestre + LDA",2.4,3.56,1.1,1.51,1.18,4.14,7.85,12.29,3.55,2.57
+"Basic, reg. intera + LDA",2.38,4.98,1.85,6.98,1.5,3.28,6.0,11.81,4.2,6.73
+static + LDA (reg. intera),0.97,0.56,2.41,4.14,3.11,3.75,5.74,5.82,4.75,5.2
+static + LDA +center (trasduttivo),0.9,2.07,2.52,2.98,3.33,4.52,5.78,5.89,5.07,4.52
+"Tutte le feature, reg. intera + LDA",0.98,1.04,1.16,3.25,0.59,2.69,3.57,7.39,4.97,10.23
+WiFiGAT non addestrata (norm=none),1.44,2.85,1.99,1.57,1.73,1.51,2.35,5.82,2.94,6.08
+WiFiGAT addestrata ep.40 (norm=none),2.42,3.85,3.36,6.56,2.21,6.48,5.65,6.48,3.15,5.94
+WiFiGAT addestrata ep.40 (norm=none) +center (trasduttivo),2.3,3.53,2.85,7.32,2.32,5.66,5.67,6.1,3.32,7.86

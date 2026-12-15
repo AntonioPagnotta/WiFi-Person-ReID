@@ -1,0 +1,9 @@
+metodo,media mAP,media R1,cross mAP,cross R1,cross_rev mAP,cross_rev R1,same_saluto mAP,same_saluto R1,same_tpose mAP,same_tpose R1
+Rete non addestrata,11.69,9.77,10.65,6.36,12.8,14.55,14.1,12.73,9.2,5.45
+Rete non addestrata +center (trasduttivo),12.29,9.55,12.24,10.0,12.51,12.73,14.79,10.91,9.62,4.55
+Handcrafted (coseno),15.38,14.55,14.87,16.36,13.65,12.73,20.17,18.18,12.82,10.91
+Handcrafted (coseno) +center (trasduttivo),15.64,17.05,14.65,16.36,14.46,20.0,20.58,20.91,12.87,10.91
+Handcrafted + LDA,19.29,19.55,17.8,21.82,17.25,15.45,24.2,20.0,17.9,20.91
+Handcrafted + LDA +center (trasduttivo),19.44,21.14,17.77,20.91,17.88,21.82,23.87,19.09,18.24,22.73
+Rete addestrata,14.82,10.23,13.09,7.27,14.02,12.73,20.51,16.36,11.68,4.55
+Rete addestrata +center (trasduttivo),15.06,11.36,13.85,10.91,13.51,10.91,20.81,19.09,12.09,4.55

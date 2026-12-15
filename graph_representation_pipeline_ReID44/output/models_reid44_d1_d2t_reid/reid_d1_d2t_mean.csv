@@ -1,0 +1,9 @@
+metodo,media mAP,media R1,cross mAP,cross R1,cross_rev mAP,cross_rev R1,same_saluto mAP,same_saluto R1,same_tpose mAP,same_tpose R1
+RANDOM (caso),8.06,4.52,8.56,4.86,8.55,5.18,7.54,3.45,7.58,4.59
+Rete non addestrata,9.39,4.09,9.13,3.64,10.19,7.27,8.4,0.91,9.85,4.55
+Handcrafted (coseno),15.21,14.32,14.64,15.45,13.71,13.64,20.05,17.27,12.43,10.91
+Handcrafted (coseno) +center (trasduttivo),15.33,16.14,14.49,17.27,14.07,17.27,20.21,19.09,12.56,10.91
+Handcrafted + LDA,18.25,18.41,16.21,15.45,16.04,18.18,24.37,20.0,16.39,20.0
+Handcrafted + LDA +center (trasduttivo),18.41,18.18,16.32,15.45,15.93,17.27,24.69,20.0,16.68,20.0
+"WiFiGAT full-D1 (norm=none, 3 seed)",15.71,12.42,14.25,10.91,14.73,11.52,20.06,18.18,13.8,9.09
+"WiFiGAT full-D1 (norm=none, 3 seed) +center (trasduttivo)",16.07,13.18,14.82,12.12,14.73,12.42,20.62,18.79,14.13,9.39
