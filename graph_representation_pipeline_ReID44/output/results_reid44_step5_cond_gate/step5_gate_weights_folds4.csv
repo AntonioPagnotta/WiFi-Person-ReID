@@ -1,0 +1,22 @@
+variant,phase_mode,subset,gate_amp_mean,gate_amp_std,gate_amp_min,gate_amp_max,gate_phase_mean
+cond_graph_lg0.0,pd,all_test,0.496,0.038,0.401,0.583,0.504
+cond_graph_lg0.0,pd,saluto,0.498,0.038,0.412,0.566,0.502
+cond_graph_lg0.0,pd,tpose,0.495,0.038,0.408,0.581,0.505
+cond_graph_lg0.0002,pd,all_test,0.499,0.038,0.399,0.592,0.501
+cond_graph_lg0.0002,pd,saluto,0.501,0.037,0.409,0.566,0.499
+cond_graph_lg0.0002,pd,tpose,0.496,0.038,0.419,0.59,0.504
+cond_node_lg0.0002,pd,all_test,0.477,0.035,0.389,0.573,0.523
+cond_node_lg0.0002,pd,saluto,0.476,0.035,0.392,0.568,0.524
+cond_node_lg0.0002,pd,tpose,0.479,0.034,0.401,0.557,0.521
+graph_lg0.0,pd,all_test,0.473,0.056,0.348,0.61,0.527
+graph_lg0.0,pd,saluto,0.467,0.051,0.355,0.58,0.533
+graph_lg0.0,pd,tpose,0.479,0.06,0.353,0.604,0.521
+graph_lg0.0002,pd,all_test,0.474,0.056,0.343,0.61,0.526
+graph_lg0.0002,pd,saluto,0.469,0.051,0.352,0.569,0.531
+graph_lg0.0002,pd,tpose,0.479,0.061,0.349,0.609,0.521
+graph_lg0.002 [Step 3],pd,all_test,0.471,0.056,0.337,0.6,0.529
+graph_lg0.002 [Step 3],pd,saluto,0.466,0.051,0.348,0.568,0.534
+graph_lg0.002 [Step 3],pd,tpose,0.477,0.06,0.339,0.598,0.523
+node_lg0.002 [Step 3],pd,all_test,0.485,0.032,0.396,0.561,0.515
+node_lg0.002 [Step 3],pd,saluto,0.484,0.033,0.417,0.555,0.516
+node_lg0.002 [Step 3],pd,tpose,0.485,0.032,0.397,0.554,0.515

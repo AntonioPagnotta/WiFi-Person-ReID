@@ -1,0 +1,7 @@
+method,mean mAP,mean R1,cross mAP,cross R1,cross_rev mAP,cross_rev R1,same_saluto mAP,same_saluto R1,same_tpose mAP,same_tpose R1
+"CNNAttn (pd, sub_pca=None)",34.45,32.39,31.94,30.0,30.16,25.45,38.97,35.45,36.71,38.64
+"CNNAttn (pd, sub_pca=16)",27.57,25.68,27.04,23.64,26.65,25.91,29.3,28.64,27.28,24.55
+"CNNAttn (pd, sub_pca=24)",25.96,21.36,23.38,14.55,23.43,18.64,28.92,25.45,28.1,26.82
+"CNNAttn (hampel, sub_pca=None)",40.47,40.34,34.89,29.55,34.43,35.91,49.61,50.91,42.97,45.0
+"CNNAttn (hampel, sub_pca=16)",37.31,37.61,32.68,28.18,31.86,30.91,46.51,52.27,38.2,39.09
+"CNNAttn (hampel, sub_pca=24)",36.7,36.02,31.83,28.64,31.77,28.18,42.79,43.64,40.43,43.64
